@@ -1,5 +1,5 @@
 # NEXORA AI — API CONTRACT
-
+   
 ## Project
 Autonomous Multi-Agent Business Intelligence Platform.
 
